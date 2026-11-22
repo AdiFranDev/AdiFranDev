@@ -1,15 +1,10 @@
 
 <div align="center">
 
-[<img src="https://media.giphy.com/media/sIIhZliB2McAo/giphy.gif" width="80" alt="Nyan Cat"/>](https://media.giphy.com/media/sIIhZliB2McAo/giphy.gif)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=45&duration=1000&pause=500&color=4A90D9&center=true&vCenter=true&repeat=false&width=600&height=80&lines=Francis+Adrian+Esteban" alt="Name" />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[<img src="https://media.giphy.com/media/sIIhZliB2McAo/giphy.gif" width="80" alt="Nyan Cat"/>](https://media.giphy.com/media/sIIhZliB2McAo/giphy.gif)
+<p align="center"><img src="https://media.giphy.com/media/sIIhZliB2McAo/giphy.gif" width="56" alt="Nyan Cat"/>&nbsp;<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=32&duration=1000&pause=500&color=4A90D9&center=true&vCenter=true&repeat=false&width=440&height=60&lines=Francis+Adrian+Esteban" alt="Francis Adrian Esteban" />&nbsp;<img src="https://media.giphy.com/media/sIIhZliB2McAo/giphy.gif" width="56" alt="Nyan Cat"/></p>
 
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=20&duration=2500&pause=1000&color=FF69B4&center=true&vCenter=true&width=900&lines=Hi+There!;Let's+connect+and+build+something+meaningful!;Maupay+na+Adlaw!;Isang+makabatang+Araw!;)
-
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=20&duration=2500&pause=1000&color=FF69B4&center=true&vCenter=true&width=900&lines=Hi+There!+%F0%9F%91%8B;Let%27s+connect+and+build+something+meaningful!;Maupay+na+Adlaw!;Isang+makabatang+Araw!" alt="Typing SVG" />
 
 </div>
 
@@ -18,13 +13,16 @@
 <div align="center">
 <br/>
 
-**AgriTech Aspirant Innovator** • **Student Developer** • **Researcher** • **Scholar** • **Volunteer**
+**Researcher** • **Scholar** • **Creative Developer** • **Student-Leader** • **Program Director**
 
 <p>
 
-<a href="https://francis-adrian-dev.vercel.app/"><img src="https://img.shields.io/badge/Francis%20Adrian-%20Dev%20Portfolio-FF69B4?style=flat-square&labelColor=24292F&logo=Refined-Github&logoColor=white" alt="Portfolio"></a>
+<a href="https://francisadrian.dev"><img src="https://img.shields.io/badge/Portfolio-francisadrian.dev-FF69B4?style=flat-square&labelColor=24292F&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/esteban-francis-adrian-g-9304a4311/)
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=K1DRLkMAAAAJ&hl=en)
+[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0009-7751-330X)
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?style=flat-square&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Francis-Adrian-Esteban)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:estebanfrancisadrian@gmail.com)
 [![Outlook](https://img.shields.io/badge/Outlook-0078D4?style=flat-square&logo=gmail&logoColor=white)](mailto:francisadrian.esteban@1.ustp.edu.ph)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/adriannotsobig)
@@ -44,12 +42,21 @@
 
 ## Featured Projects
 
-### [Urban Evacuation Routing System](https://github.com/AdiFranDev/Capacity-Scaled-Edmonds-Karp-Algorithm/tree/main/CSEK%20FINAL)
-Developed a disaster preparedness tool for Cagayan de Oro using graph algorithms and OpenStreetMap data to calculate optimal evacuation routes.
+### [CSEK Evacuation Model](https://github.com/AdiFranDev/Capacity-Scaled-Edmonds-Karp-Algorithm)
+Applies the capacity-scaled Edmonds-Karp algorithm to evacuation routing across the Downtown District 2 barangays of Cagayan de Oro, finding where routes bottleneck under limited road capacity. Lead author. [Read the preprint (SSRN)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5370429), not yet peer reviewed.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![OSMnx](https://img.shields.io/badge/OSMnx-E18A07?style=flat-square)
 ![Research](https://img.shields.io/badge/Research-D13691?style=flat-square)
+
+---
+
+### FarmBox ERP 🏆 Best Pitch winner
+A mobile-first agri-tech platform that brings AI-powered bookkeeping and resource management to smallholder farmers, with marketplace access and community engagement built in.
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Gemini API](https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
 ---
 
@@ -72,45 +79,17 @@ A DNA and RNA sequence analysis tool featuring multiple pattern matching algorit
 ---
 
 ### Currently Building
-- A personal portfolio website using **React** and **Next.js**.
+- My undergraduate thesis: proposal defended, build underway. Details coming soon.
 - An AgriTech platform to connect farmers with resources.
 - Exploring Machine Learning with **TensorFlow** and **PyTorch**.
-- Developing an **AI-driven** system for my undergraduate thesis.
-- Currently an **Intern** at **Fresco-Greenovations Inc.** learning Agritech solutions for fast integration of technology in Agriculture.
-- Building **impactful** and **scalable** projects that are **socially** and **hyperlocally** relevant.
+- My portfolio is live at **[francisadrian.dev](https://francisadrian.dev)**, built with **Next.js**, **React**, and **Tailwind CSS**.
 
 ---
 
 </td>
 <td width="35%" valign="top">
 
-## Profile
-
-A Senior Computer Science student at the University of Science and Technology of Southern Philippines (USTP) with interests in simple technology, artificial intelligence, agriculture technology, and community-driven innovation.
-
-### Focus Areas
-
-- Artificial Intelligence
-- Simple Open Source Software and Hardware Projects
-- AgriTech
-- Research and Development
-
-### Leadership & Community
-
-- Former Vice President, Computer Science Student Society (CS3)
-- 4-H Youth AgriYouth Advocate
-- Student-Leader-Volunteer
-
-### Current Goals
-
-- Building a professional portfolio
-- Expanding expertise in machine learning & deep learning
-- Exploring hardware solutions like Arduino, Esp32, & Raspberry Pi
-- Creating technology solutions with social impact
-
----
-
-## Technical Skills
+## Tech Stack
 
 | Languages | Frameworks & Libraries | Tools & Platforms |
 |:---------:|:----------------------:|:-----------------:|
@@ -122,6 +101,16 @@ A Senior Computer Science student at the University of Science and Technology of
 | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white) | [![Visual Studio](https://custom-icon-badges.demolab.com/badge/Visual%20Studio-5C2D91.svg?&logo=visualstudio&logoColor=white)](#) |
 | ![ESP 32](https://img.shields.io/badge/ESP32-000000?style=flat&logo=espressif&logoColor=white) | ![SciPy](https://img.shields.io/badge/Scipy-blue?style=flat&logo=scipy) | ![NPM](https://img.shields.io/badge/NPM-CB3837?style=flat&logo=npm&logoColor=white) |
 | ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat&logo=arduino&logoColor=white) | ![PyQt](https://img.shields.io/badge/PyQt-blue?style=flat&logo=python&logoColor=white) | [![Tinkercad](https://img.shields.io/badge/Tinkercad-000000?style=flat&logo=tinkercad&logoColor=white)](#) |
+| ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white) | ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white) | ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white) |
+
+---
+
+## About Me
+
+- A student-scholar-volunteer-researcher at the University of Science and Technology of Southern Philippines (USTP) - Cagayan de Oro.
+- A 4-Her, a Youth Agvocate passionate about empowering young people through agriculture, technology, and leadership.
+- Enjoy building projects that use simple open-source software and hardware to solve real-world problems.
+- Guided by three values: **Empathy**, **Initiative**, and **Action**.
 
 ---
     
@@ -144,9 +133,9 @@ A Senior Computer Science student at the University of Science and Technology of
 </td>
 <td width="33%" align="center">
 
-### GitHub Stats
+### Top Languages
 
-![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=AdiFranDev&layout=compact&theme=radical&hide_border=true&title_color=FF69B4&text_color=FF69B4&bg_color=0d1117)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AdiFranDev&theme=radical)
 
 </td>
 <td width="34%" align="center">
@@ -166,21 +155,7 @@ A Senior Computer Science student at the University of Science and Technology of
 
 <div align="center">
 
-<div style="text-align: center; line-height: 1.6; font-weight: bold;">
-  
-  <!-- First Line: Cat on Left, Text on Right -->
-  <div style="display: flex; align-items: center; justify-content: center; margin-bottom: 8px;">
-    <span>Tres Marias • Tope & Ella</span>
-    <div style="width: 50px; margin-left: 10px;"></div> <!-- Invisible spacer to keep text centered -->
-  </div>
-
-  <!-- Second Line: Text on Left, Cat on Right -->
-  <div style="display: flex; align-items: center; justify-content: center;">
-    <div style="width: 50px; margin-right: 10px;"></div> <!-- Invisible spacer to keep text centered -->
-    <span>Chuaya 💝 Adi</span>
-  </div>
-
-</div>
+<sup>Tres Marias • Tope & Ella<br/>Chuaya 💝 Adi</sup>
 
 </div>
 
