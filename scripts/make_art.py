@@ -11,7 +11,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "svg"
 random.seed(7)
 TAGLINE = "Automation · Research · Scholar · Senior CS Student"
-# name: (sprite number, what they do in their tile). 1 white, 2 dark tabby-white, 3/5/6 tuxedo blue/yellow/pink-nosed, 4 silver tabby-white
+# name: (sprite number, what they do in their tile). 1 white with black tail and side patch, 2 dark tabby-white, 3/5/6 tuxedo blue/yellow/pink-nosed, 4 silver tabby-white
 CATS = {"Bombolong": (3, "sleep"), "Nailong": (1, "wash"), "Rinbee": (6, "stretch"),
         "Tattoos": (4, "meow"), "Bumgit": (5, "wake"), "Sassy": (2, "hiss")}
 GREEN, PINK, SKY = "#012A23", "#C32777", "#ffe3ee"
