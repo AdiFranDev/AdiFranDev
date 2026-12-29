@@ -2,8 +2,6 @@
 
 <a href="https://francisadrian.dev"><img src="svg/banner.svg" width="100%" alt="Francis Adrian Esteban: automation, research, scholar, senior CS student. Six pixel cats chase a ball of yarn."></a>
 
-<br><br>
-
 <p>Senior Computer Science student at USTP Cagayan de Oro.<br>I build research models, agri-tech systems, and the student programs around them.</p>
 
 <p><a href="https://francisadrian.dev"><img src="https://img.shields.io/badge/See_my_work-francisadrian.dev-C32777?style=for-the-badge&labelColor=012A23" alt="See my work at francisadrian.dev"></a></p>
@@ -23,9 +21,9 @@
 <h3>Featured</h3>
 
 <ul>
-<li><a href="https://github.com/AdiFranDev/Capacity-Scaled-Edmonds-Karp-Algorithm"><b>CSEK Evacuation Model</b></a>: finds where Cagayan de Oro's evacuation routes bottleneck. <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5370429">Preprint</a></li>
+<li><a href="https://github.com/AdiFranDev/Capacity-Scaled-Edmonds-Karp-Algorithm"><b>CSEK Evacuation Model</b></a>: <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5370429">research</a> on where Cagayan de Oro's evacuation routes bottleneck.</li>
 <li><b>FarmBox ERP</b>: AI-powered bookkeeping for smallholder farmers. 🏆 Best Pitch winner</li>
-<li><a href="https://github.com/AdiFranDev/AutoMotif_v2.1"><b>AutoMotif</b></a>: DNA and RNA motif finder in C++.</li>
+<li><b>Undergraduate Thesis</b>: graph theory applied to road networks. 🚧 Under development</li>
 </ul>
 
 <p><a href="https://francisadrian.dev">More projects on my portfolio →</a></p>
