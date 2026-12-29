@@ -1,62 +1,16 @@
-<div align="center">
-
-<a href="https://francisadrian.dev"><img src="svg/banner.svg" width="100%" alt="Francis Adrian Esteban: automation, research, scholar, senior CS student. Six pixel cats chase a ball of yarn."></a>
-
-<p>Senior Computer Science student at USTP Cagayan de Oro.<br>I build research models, agri-tech systems, and the student programs around them.</p>
-
-<p><a href="https://francisadrian.dev"><img src="https://img.shields.io/badge/See_my_work-francisadrian.dev-C32777?style=for-the-badge&labelColor=012A23" alt="See my work at francisadrian.dev"></a></p>
-
 <p>
-<a href="https://www.linkedin.com/in/francisadrian-esteban/"><img src="https://img.shields.io/badge/LinkedIn-012A23?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0ZGN0VCMyI%2BPHBhdGggZD0iTTIgOGg0djE0SDJ6TTQgMmEyLjMgMi4zIDAgMSAxIDAgNC42QTIuMyAyLjMgMCAwIDEgNCAyek05IDhoMy44djJjLjYtMS4xIDItMi4zIDQuMi0yLjMgNC4zIDAgNSAyLjggNSA2LjVWMjJoLTR2LTdjMC0xLjcgMC0zLjgtMi4zLTMuOFMxMyAxMyAxMyAxNC45MDBWMjJIOXoiLz48L3N2Zz4%3D&logoColor=FF7EB3" alt="LinkedIn"></a>
-<a href="https://scholar.google.com/citations?user=K1DRLkMAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google_Scholar-012A23?style=flat-square&logo=googlescholar&logoColor=FF7EB3" alt="Google Scholar"></a>
-<a href="https://orcid.org/0009-0009-7751-330X"><img src="https://img.shields.io/badge/ORCID-012A23?style=flat-square&logo=orcid&logoColor=FF7EB3" alt="ORCID"></a>
-<a href="https://www.researchgate.net/profile/Francis-Adrian-Esteban"><img src="https://img.shields.io/badge/ResearchGate-012A23?style=flat-square&logo=researchgate&logoColor=FF7EB3" alt="ResearchGate"></a>
-<a href="mailto:estebanfrancisadrian@gmail.com"><img src="https://img.shields.io/badge/Email-012A23?style=flat-square&logo=gmail&logoColor=FF7EB3" alt="Email"></a>
-<a href="https://www.facebook.com/adriannotsobig"><img src="https://img.shields.io/badge/Facebook-012A23?style=flat-square&logo=facebook&logoColor=FF7EB3" alt="Facebook"></a>
-<a href="https://www.instagram.com/adriannotsosmol_/"><img src="https://img.shields.io/badge/Instagram-012A23?style=flat-square&logo=instagram&logoColor=FF7EB3" alt="Instagram"></a>
+<a href="https://francisadrian.dev"><picture><source media="(max-width: 640px)" srcset="svg/hero-phone.svg"><img src="svg/hero.svg" width="100%" align="top" alt="Francis Adrian Esteban. Automation · Research · Scholar · Senior CS Student. Six pixel cats chase a ball of yarn."></picture></a>
+<a href="https://francisadrian.dev"><picture><source media="(max-width: 640px)" srcset="svg/about-phone.svg"><img src="svg/about.svg" width="100%" align="top" alt="About: senior Computer Science student at USTP Cagayan de Oro. I build research models, agri-tech systems, and the student programs around them. See my work at francisadrian.dev."></picture></a>
+<picture><source media="(max-width: 640px)" srcset="svg/featured-phone.svg"><img src="svg/featured.svg" width="100%" align="top" alt="Featured"></picture>
+<a href="https://github.com/AdiFranDev/Capacity-Scaled-Edmonds-Karp-Algorithm"><picture><source media="(max-width: 640px)" srcset="svg/csek-phone.svg"><img src="svg/csek.svg" width="80%" align="top" alt="CSEK Evacuation Model: finds where Cagayan de Oro's evacuation routes bottleneck."></picture></a><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5370429"><picture><source media="(max-width: 640px)" srcset="svg/paper-phone.svg"><img src="svg/paper.svg" width="20%" align="top" alt="Read the CSEK paper"></picture></a>
+<a href="https://francisadrian.dev"><picture><source media="(max-width: 640px)" srcset="svg/farmbox-phone.svg"><img src="svg/farmbox.svg" width="100%" align="top" alt="FarmBox ERP: AI-powered bookkeeping for smallholder farmers. Best Pitch winner."></picture></a>
+<picture><source media="(max-width: 640px)" srcset="svg/thesis-phone.svg"><img src="svg/thesis.svg" width="100%" align="top" alt="Undergraduate Thesis: graph theory applied to road networks. Under development."></picture>
+<a href="https://francisadrian.dev"><picture><source media="(max-width: 640px)" srcset="svg/more-phone.svg"><img src="svg/more.svg" width="100%" align="top" alt="These are just the featured ones. For further information, check my portfolio."></picture></a>
+<picture><source media="(max-width: 640px)" srcset="svg/stack-phone.svg"><img src="svg/stack.svg" width="100%" align="top" alt="Stack: Python, C++, TypeScript, React, Next.js, Node.js, PyTorch, ESP32, Docker, n8n, Zapier, Make"></picture>
+<picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/AdiFranDev/AdiFranDev/output/stats-phone.svg"><img src="https://raw.githubusercontent.com/AdiFranDev/AdiFranDev/output/stats.svg" width="100%" align="top" alt="Coding streak, top languages and productive time"></picture>
+<picture><source media="(max-width: 640px)" srcset="svg/cats-phone.svg"><img src="svg/cats.svg" width="100%" align="top" alt="The cats behind the commits: Bombolong, Nailong, Rinbee, Tattoos, Bumgit, Sassy"></picture>
+<picture><source media="(max-width: 640px)" srcset="svg/contact-phone.svg"><img src="svg/contact.svg" width="100%" align="top" alt="Say hi"></picture>
+<a href="https://www.linkedin.com/in/francisadrian-esteban/"><picture><source media="(max-width: 640px)" srcset="svg/link-linkedin-phone.svg"><img src="svg/link-linkedin.svg" width="25%" align="top" alt="LinkedIn"></picture></a><a href="https://scholar.google.com/citations?user=K1DRLkMAAAAJ&hl=en"><picture><source media="(max-width: 640px)" srcset="svg/link-scholar-phone.svg"><img src="svg/link-scholar.svg" width="25%" align="top" alt="Scholar"></picture></a><a href="https://orcid.org/0009-0009-7751-330X"><picture><source media="(max-width: 640px)" srcset="svg/link-orcid-phone.svg"><img src="svg/link-orcid.svg" width="25%" align="top" alt="ORCID"></picture></a><a href="https://www.researchgate.net/profile/Francis-Adrian-Esteban"><picture><source media="(max-width: 640px)" srcset="svg/link-researchgate-phone.svg"><img src="svg/link-researchgate.svg" width="25%" align="top" alt="ResearchGate"></picture></a>
+<a href="mailto:estebanfrancisadrian@gmail.com"><picture><source media="(max-width: 640px)" srcset="svg/link-email-phone.svg"><img src="svg/link-email.svg" width="33.33%" align="top" alt="Email"></picture></a><a href="https://www.facebook.com/adriannotsobig"><picture><source media="(max-width: 640px)" srcset="svg/link-facebook-phone.svg"><img src="svg/link-facebook.svg" width="33.33%" align="top" alt="Facebook"></picture></a><a href="https://www.instagram.com/adriannotsosmol_/"><picture><source media="(max-width: 640px)" srcset="svg/link-instagram-phone.svg"><img src="svg/link-instagram.svg" width="33.33%" align="top" alt="Instagram"></picture></a>
+<picture><source media="(max-width: 640px)" srcset="svg/goodnight-phone.svg"><img src="svg/goodnight.svg" width="100%" align="top" alt="Tres Marias, Tope and Ella. Chuaya and Adi. Bombolong sleeps beside the yarn."></picture>
 </p>
-
-</div>
-
-<h3>Featured</h3>
-
-<ul>
-<li><a href="https://github.com/AdiFranDev/Capacity-Scaled-Edmonds-Karp-Algorithm"><b>CSEK Evacuation Model</b></a>: <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5370429">research</a> on where Cagayan de Oro's evacuation routes bottleneck.</li>
-<li><b>FarmBox ERP</b>: AI-powered bookkeeping for smallholder farmers. 🏆 Best Pitch winner</li>
-<li><b>Undergraduate Thesis</b>: graph theory applied to road networks. 🚧 Under development</li>
-</ul>
-
-<p><a href="https://francisadrian.dev">More projects on my portfolio →</a></p>
-
-<h3>Stack</h3>
-
-<p>
-<img src="https://img.shields.io/badge/Python-012A23?style=flat-square&logo=python&logoColor=FF7EB3" alt="Python">
-<img src="https://img.shields.io/badge/C%2B%2B-012A23?style=flat-square&logo=cplusplus&logoColor=FF7EB3" alt="C++">
-<img src="https://img.shields.io/badge/TypeScript-012A23?style=flat-square&logo=typescript&logoColor=FF7EB3" alt="TypeScript">
-<img src="https://img.shields.io/badge/React-012A23?style=flat-square&logo=react&logoColor=FF7EB3" alt="React">
-<img src="https://img.shields.io/badge/Next.js-012A23?style=flat-square&logo=nextdotjs&logoColor=FF7EB3" alt="Next.js">
-<img src="https://img.shields.io/badge/PyTorch-012A23?style=flat-square&logo=pytorch&logoColor=FF7EB3" alt="PyTorch">
-<img src="https://img.shields.io/badge/ESP32-012A23?style=flat-square&logo=espressif&logoColor=FF7EB3" alt="ESP32">
-<img src="https://img.shields.io/badge/Docker-012A23?style=flat-square&logo=docker&logoColor=FF7EB3" alt="Docker">
-<img src="https://img.shields.io/badge/n8n-012A23?style=flat-square&logo=n8n&logoColor=FF7EB3" alt="n8n">
-<img src="https://img.shields.io/badge/Zapier-012A23?style=flat-square&logo=zapier&logoColor=FF7EB3" alt="Zapier">
-<img src="https://img.shields.io/badge/Make-012A23?style=flat-square&logo=make&logoColor=FF7EB3" alt="Make">
-</p>
-
-<img src="https://raw.githubusercontent.com/AdiFranDev/AdiFranDev/output/stats.svg" width="100%" alt="Coding streak, top languages and productive time">
-
-<h3 align="center">The cats behind the commits</h3>
-
-<table align="center">
-<tr>
-<td align="center"><img src="svg/cat-bombolong.svg" width="110" alt="Bombolong sleeping"><br><b>Bombolong</b></td>
-<td align="center"><img src="svg/cat-nailong.svg" width="110" alt="Nailong washing a paw"><br><b>Nailong</b></td>
-<td align="center"><img src="svg/cat-rinbee.svg" width="110" alt="Rinbee stretching"><br><b>Rinbee</b></td>
-<td align="center"><img src="svg/cat-tattoos.svg" width="110" alt="Tattoos meowing"><br><b>Tattoos</b></td>
-<td align="center"><img src="svg/cat-bumgit.svg" width="110" alt="Bumgit waking up"><br><b>Bumgit</b></td>
-<td align="center"><img src="svg/cat-sassy.svg" width="110" alt="Sassy hissing"><br><b>Sassy</b></td>
-</tr>
-</table>
-
-<p align="center"><sup>Tres Marias • Tope & Ella<br>Chuaya 💝 Adi</sup></p>

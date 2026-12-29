@@ -1,16 +1,17 @@
-"""Draws svg/stats-base.svg with current GitHub numbers. Standard library only.
+"""Fills svg/stats-base.svg and its phone version with current GitHub numbers. Standard library only.
 
     python scripts/stats.py --check       self-check, no network
-    python scripts/stats.py stats.svg     needs GITHUB_TOKEN; runs daily from .github/workflows/stats.yml
+    python scripts/stats.py some/folder   needs GITHUB_TOKEN; runs daily from .github/workflows/stats.yml
 
-Any API error stops the run, so the last good image stays published.
+Any API error stops the run, so the last good images stay published.
 """
 import collections, datetime as dt, json, os, pathlib, sys, urllib.request
 from html import escape
 
 LOGIN = "AdiFranDev"
 MANILA = dt.timezone(dt.timedelta(hours=8))
-BASE = pathlib.Path(__file__).resolve().parent.parent / "svg" / "stats-base.svg"
+SVG = pathlib.Path(__file__).resolve().parent.parent / "svg"
+LAYOUTS = {"stats.svg": "stats-base.svg", "stats-phone.svg": "stats-base-phone.svg"}   # published name: empty signs
 PINK, SOFT, INK = "#C32777", "#eba3c4", "#2f5d4e"
 
 
@@ -97,30 +98,32 @@ def ampm(h):
     return f"{h % 12 or 12} {'AM' if h < 12 else 'PM'}"
 
 
-def draw(d):
+def draw(d, base):
     x = 36                                               # sign 1: streak
     beside = x + 11 + 29 * len(str(d["current"]))        # clear of the big number, however many digits
-    out = [text(x, 112, d["current"], 52, PINK, 700),
-           text(beside, 94, "day in" if d["current"] == 1 else "days in", 14), text(beside, 112, "a row", 14),
-           text(x, 146, f'{d["longest"]} longest streak', 13), text(x, 166, f'{d["total"]} contributions', 13)]
-    x, top = 296, d["languages"][0][1]                   # sign 2: languages
+    streak = [text(x, 112, d["current"], 52, PINK, 700),
+              text(beside, 94, "day in" if d["current"] == 1 else "days in", 14), text(beside, 112, "a row", 14),
+              text(x, 146, f'{d["longest"]} longest streak', 13), text(x, 166, f'{d["total"]} contributions', 13)]
+    x, top, langs = 296, d["languages"][0][1], []        # sign 2: languages
     for i, (name, n) in enumerate(d["languages"]):
         y, w = 58 + i * 17.5, round(96 * n / top)
         short = name if len(name) <= 11 else name[:10] + "…"
-        out += [text(x, y + 11, short, 13), rect(x + 86, y + 2, w, 10, PINK), text(x + 92 + w, y + 11, n, 12)]
-    out.append(text(x, 180, "public repos by main language", 11))
-    x, base, hours = 556, 144, d["hours"]                # sign 3: hours
+        langs += [text(x, y + 11, short, 13), rect(x + 86, y + 2, w, 10, PINK), text(x + 92 + w, y + 11, n, 12)]
+    langs.append(text(x, 180, "public repos by main language", 11))
+    x, floor, hours = 556, 144, d["hours"]               # sign 3: hours
     peak = hours.index(max(hours))
+    bars = [rect(x, floor, 207, 2, INK)]
     for h, n in enumerate(hours):
         if n:
             tall = max(1, round(70 * n / hours[peak]))
-            out.append(rect(x + h * 8.7, base - tall, 6, tall, PINK if h == peak else SOFT))
-    out.append(rect(x, base, 207, 2, INK))
-    out += [text(x + h * 8.7, base + 16, ampm(h), 11) for h in (0, 6, 12, 18)]
-    out.append(text(x, 180, f"most commits around {ampm(peak)}, Manila", 11))
-    svg = BASE.read_text(encoding="utf-8")
-    assert svg.count("<!--STATS-->") == 1, "marker missing from stats-base.svg"
-    return svg.replace("<!--STATS-->", "".join(out))
+            bars.append(rect(x + h * 8.7, floor - tall, 6, tall, PINK if h == peak else SOFT))
+    bars += [text(x + h * 8.7, floor + 16, ampm(h), 11) for h in (0, 6, 12, 18)]
+    bars.append(text(x, 180, f"most commits around {ampm(peak)}, Manila", 11))
+    svg = (SVG / base).read_text(encoding="utf-8")
+    for mark, parts in (("STREAK", streak), ("LANGUAGES", langs), ("HOURS", bars)):
+        assert svg.count(f"<!--{mark}-->") == 1, f"{mark} marker missing from {base}"
+        svg = svg.replace(f"<!--{mark}-->", "".join(parts))
+    return svg
 
 
 def check():
@@ -132,8 +135,11 @@ def check():
     h = by_hour(["2026-01-01T16:30:00Z", "2026-01-02T00:30:00.000+08:00", "2026-01-01T12:00:00Z"])
     assert h[0] == 2 and h[20] == 1 and sum(h) == 3      # UTC and +08:00 stamps agree
     import xml.dom.minidom
-    xml.dom.minidom.parseString(draw({"current": 1234, "longest": 1234, "total": 99999, "hours": h,
-                                      "languages": [("Jupyter Notebook", 9), ("A&B", 1)]}))
+    d = {"current": 1234, "longest": 1234, "total": 99999, "hours": h, "languages": [("Jupyter Notebook", 9), ("A&B", 1)]}
+    for base in LAYOUTS.values():
+        svg = draw(d, base)
+        xml.dom.minidom.parseString(svg)
+        assert "<!--" not in svg and ">1234<" in svg
     print("check ok")
 
 
@@ -142,7 +148,8 @@ if __name__ == "__main__":
         check()
     elif len(sys.argv) == 2:
         data = fetch()
-        pathlib.Path(sys.argv[1]).write_text(draw(data), encoding="utf-8")
+        for name, base in LAYOUTS.items():
+            (pathlib.Path(sys.argv[1]) / name).write_text(draw(data, base), encoding="utf-8")
         print(data)
     else:
         sys.exit(__doc__)

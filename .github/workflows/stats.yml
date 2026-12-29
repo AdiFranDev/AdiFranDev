@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [scripts/stats.py, svg/stats-base.svg, .github/workflows/stats.yml]
+    paths: [scripts/stats.py, "svg/stats-base*.svg", .github/workflows/stats.yml]
 
 permissions:
   contents: write
@@ -21,14 +21,14 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - run: python3 scripts/stats.py --check
-      - run: python3 scripts/stats.py "$RUNNER_TEMP/stats.svg"
+      - run: python3 scripts/stats.py "$RUNNER_TEMP"
         env:
           GITHUB_TOKEN: ${{ github.token }}
-      # "output" holds one commit with one file, replaced each day; main is never touched
+      # "output" holds one commit with two files, replaced each day; main is never touched
       - name: Publish to the output branch
         run: |
           git switch --orphan output
-          cp "$RUNNER_TEMP/stats.svg" stats.svg
-          git add stats.svg
+          cp "$RUNNER_TEMP"/stats*.svg .
+          git add stats.svg stats-phone.svg
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Refresh stats"
           git push --force origin output
